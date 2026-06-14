@@ -1,0 +1,64 @@
+{
+  "animals": [
+    {
+      "id": 1,
+      "nome": "Rex",
+      "especie": "Cachorro",
+      "descricao": "Cachorro de porte médio, muito dócil e brincalhão. Foi encontrado perto do parque central, aparenta estar bem alimentado mas sem coleira.",
+      "dataAvistamento": "2026-06-01",
+      "idadeAproximada": 3,
+      "status": "disponivel",
+      "fotoUrl": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=300&fit=crop",
+      "latitude": -16.6799,
+      "longitude": -49.2550
+    },
+    {
+      "id": 2,
+      "nome": "Mimi",
+      "especie": "Gato",
+      "descricao": "Gata branca e cinza, muito carinhosa. Encontrada no estacionamento do shopping, parece estar acostumada com pessoas.",
+      "dataAvistamento": "2026-05-28",
+      "idadeAproximada": 2,
+      "status": "adotado",
+      "fotoUrl": "https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400&h=300&fit=crop",
+      "latitude": -16.6869,
+      "longitude": -49.2648
+    },
+    {
+      "id": 3,
+      "nome": "Caramelo",
+      "especie": "Cachorro",
+      "descricao": "Vira-lata caramelo clássico brasileiro, porte grande. Visto andando pela avenida principal, parece saudável mas precisa de um lar.",
+      "dataAvistamento": "2026-06-05",
+      "idadeAproximada": 5,
+      "status": "disponivel",
+      "fotoUrl": "https://images.unsplash.com/photo-1558788353-f76d92427f16?w=400&h=300&fit=crop",
+      "latitude": -16.6735,
+      "longitude": -49.2470
+    },
+    {
+      "id": 4,
+      "nome": "Luna",
+      "especie": "Gato",
+      "descricao": "Gata preta com olhos verdes, tímida mas curiosa. Encontrada no telhado de uma casa abandonada, precisa de socialização.",
+      "dataAvistamento": "2026-06-08",
+      "idadeAproximada": 1,
+      "status": "tutor_encontrado",
+      "fotoUrl": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=400&h=300&fit=crop",
+      "latitude": -16.6920,
+      "longitude": -49.2700
+    },
+    {
+      "id": 5,
+      "nome": "Thor",
+      "especie": "Cachorro",
+      "descricao": "Cachorro de porte pequeno, raça mista com pinscher. Muito ativo e alerta. Foi resgatado por um voluntário e está em abrigo temporário.",
+      "dataAvistamento": "2026-05-20",
+      "idadeAproximada": 4,
+      "status": "resgatado",
+      "fotoUrl": "https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?w=400&h=300&fit=crop",
+      "latitude": -16.6850,
+      "longitude": -49.2580
+    }
+  ]
+}
